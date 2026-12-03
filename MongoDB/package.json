@@ -1,0 +1,21 @@
+{
+  "name": "to_do_list_application",
+  "version": "1.0.0",
+  "description": "It is a toDoList appliction with front and back end",
+  "license": "ISC",
+  "author": "Sujauddin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1",
+    "mongoose": "^9.13.1",
+    "nodemon": "^3.1.14"
+  }
+}
