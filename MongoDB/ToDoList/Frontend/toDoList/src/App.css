@@ -1,0 +1,51 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Heading{
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+.sub-heading{
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.todo-input{
+  display: block;
+  margin: 1rem auto;
+  padding: 0.5rem;
+  font-size: 1.2rem;
+}
+.add-button{
+  display: block;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.todo-list{
+  list-style-type: none;
+  padding: 0;
+  margin: 1rem auto;
+  max-width: 400px;
+  font-size: larger;
+  justify-content: center;
+  
+} 
+.delete-button{
+  margin-left: 1rem;
+  padding: 0.2rem 0.5rem;
+  font-size: 1rem;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+}
